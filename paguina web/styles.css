@@ -1,0 +1,267 @@
+/* ==========================================================================
+   1. ESTILOS GENERALES Y FONDO
+   ========================================================================== */
+body {
+    background-color: #e3f2fd; /* Color de fondo azul marino suave */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center; /* Centrar todo el texto e hijos */
+    margin: 0;
+    padding: 0;
+    color: #333;
+    overflow-x: hidden;
+    position: relative;
+    min-height: 100vh;
+}
+
+header {
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #0077b6, #0096c7);
+    color: white;
+    border-bottom: 5px solid #007791;
+}
+
+/* ==========================================================================
+   2. LOGO EN CÍRCULO / ÓVALO
+   ========================================================================== */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.logo-oval {
+    background-color: white;
+    color: #0077b6;
+    padding: 15px 25px;
+    border-radius: 50%;
+    font-weight: bold;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: inline-block;
+}
+
+.logo-img {
+    max-width: 60px;
+    display: block;
+    margin: 0 auto 5px auto;
+}
+
+/* ==========================================================================
+   3. BOTONES DE NAVEGACIÓN SEPARADOS
+   ========================================================================== */
+nav {
+    margin: 25px 0;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px; /* Separación entre los botones */
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0077b6;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #03045e;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* ==========================================================================
+   4. CONTENEDORES Y TARJETAS (CARDS)
+   ========================================================================== */
+.content-section {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    color: #003049;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #0077b6;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 20px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 600px;
+    transition: transform 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.01);
+}
+
+.card.highlight {
+    background-color: #caf0f8;
+    border-left: 5px solid #00b4d8;
+}
+
+/* Títulos internos de tarjetas (Valores, Objetivos, Contacto) */
+.val-title, .obj-title, .contact-title {
+    color: #0077b6;
+    margin-top: 0;
+    font-size: 1.3rem;
+}
+
+.icon {
+    font-size: 1.4rem;
+    vertical-align: middle;
+}
+
+/* ==========================================================================
+   5. LISTAS DE MENÚ (PRODUCTOS)
+   ========================================================================== */
+.menu-cat-title {
+    color: #003049;
+    font-size: 1.6rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.menu-subcat-title {
+    color: #0096c7;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #bde0fe;
+    display: inline-block;
+    padding-bottom: 2px;
+}
+
+.menu-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 450px;
+}
+
+.menu-list li {
+    padding: 10px 0;
+    border-bottom: 1px dashed #e3f2fd;
+    font-size: 1.1rem;
+    display: flex;
+    justify-content: space-between; /* Alinea el nombre a la izquierda y el precio a la derecha */
+}
+
+.menu-list li:last-child {
+    border-bottom: none;
+}
+
+/* ==========================================================================
+   6. EFECTO DE ANIMALES CAYENDO (LLUVIA MARINA)
+   ========================================================================== */
+.falling-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* No interfiere con los clics del usuario */
+    z-index: 9999;
+    overflow: hidden;
+}
+
+.animal {
+    position: absolute;
+    top: -50px;
+    font-size: 28px;
+    user-select: none;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+    10% { 
+        opacity: 0.8; 
+    }
+    90% { 
+        opacity: 0.8; 
+    }
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ==========================================================================
+   7. PIE DE PÁGINA (FOOTER)
+   ========================================================================== */
+footer {
+    background-color: #003049;
+    color: #f8f9fa;
+    padding: 40px 20px;
+    margin-top: 60px;
+    border-top: 6px solid #f77f00;
+    position: relative;
+}
+
+.footer-info {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+.footer-info p {
+    margin: 8px 0;
+}
+
+.footer-author {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 20px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.footer-author p {
+    margin: 5px 0;
+    font-size: 0.9rem;
+    color: #ced4da;
+}
+
+.author-name {
+    font-size: 1.2rem;
+    color: #f77f00;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin: 8px 0;
+}
+
+.maps-link {
+    color: #00b4d8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+.maps-link:hover {
+    text-decoration: underline;
+    color: #00f0ff;
+}
